@@ -1,1 +1,1 @@
-# vid-o-intro
+# video-intro
